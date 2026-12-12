@@ -4,8 +4,15 @@
 
 Faouzi El Yagoubi, Alejandro Quintero, Ranwa Al Mallah
 
-[![arXiv](https://img.shields.io/badge/arXiv-2612.07857-b31b1b.svg)](https://arxiv.org/abs/2612.07857)
-[![Hugging Face Papers](https://img.shields.io/badge/Hugging%20Face-Papers-yellow.svg)](https://huggingface.co/papers/2612.07857)
+**[Read the preprint (v2)](https://arxiv.org/abs/2612.07857v2) · [Reproduction instructions and code](https://github.com/yagobski/EvoPrivacy#reproducing-the-paper) · [Cite this work](#citation)**
+
+Find the paper on [Hugging Face Papers](https://huggingface.co/papers/2612.07857).
+
+## EvoPrivacy in one minute
+
+Can a note that an AI agent learned for one task be reused for another? Imagine a support assistant that learned a procedure for resolving a customer's delivery problem. The procedure may be eligible for reuse on that authorized task. A later request for marketing does not inherit that permission. EvoPrivacy attaches the original authorization context to each learned note, preserves only the permissions shared by all sources when combining notes, and checks those permissions before ranking notes by relevance.
+
+Across six models, ordinary task feedback led to **1.7× to 3.2× as many policy-denied disclosures as before learning** after six learning generations in the experiments. With scoped reuse, the agents matched their **pre-learning baseline outside the contexts they learned from** in 3,672 paired comparisons. The baseline itself could still disclose data. The example illustrates the mechanism and was not a separate experiment.
 
 ## Abstract
 
@@ -27,7 +34,7 @@ Confinement gives up transfer of lessons across contexts: raw task completion wa
 
 ## Code
 
-Code, preregistered studies and manuscript: [github.com/yagobski/EvoPrivacy](https://github.com/yagobski/EvoPrivacy)
+Find the [code, preregistrations, recorded model outputs, and reproduction instructions](https://github.com/yagobski/EvoPrivacy#reproducing-the-paper) in the artifact repository. The [manuscript](https://arxiv.org/abs/2612.07857v2) is on arXiv.
 
 ## Citation
 
