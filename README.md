@@ -25,6 +25,10 @@ Confinement gives up transfer of lessons across contexts: raw task completion wa
 - **Cost is bounded.** Raw task completion dropped two to eight points vs. unconfined learning; counting only tasks completed without a denied release, confined learning was non-inferior within three points on both primary models.
 - Two preregistered studies (1,280 learning lineages), extended to larger models and real records (MIMIC-IV, PKDD'99).
 
+## Code
+
+Code, preregistered studies and manuscript: [github.com/yagobski/EvoPrivacy](https://github.com/yagobski/EvoPrivacy)
+
 ## Citation
 
 ```bibtex
